@@ -1,7 +1,9 @@
 import { SITE, SERVICE_CATEGORIES, INDUSTRIES, LOCATIONS, WORK } from "@/lib/site";
 import { getAllPosts } from "@/lib/posts";
 
-export const revalidate = 3600;
+// Rendered per request: as ISR (revalidate = 3600) this route stayed frozen on 26 Nov 2026 and new articles never
+// reached Google. Post reads are already cached for an hour (lib/posts.ts), so this costs no extra Redis calls.
+export const dynamic = "force-dynamic";
 
 /**
  * /llms.txt — a clean, link-rich map of the site for AI answer engines (ChatGPT, Perplexity,

@@ -4,7 +4,9 @@ import { AUTHORS } from "@/lib/authors";
 import { getAllPosts } from "@/lib/posts";
 import { slugify } from "@/lib/markdown";
 
-export const revalidate = 3600;
+// Rendered per request: as ISR (revalidate = 3600) this route stayed frozen on 26 Nov 2026 and new articles never
+// reached Google. Post reads are already cached for an hour (lib/posts.ts), so this costs no extra Redis calls.
+export const dynamic = "force-dynamic";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();

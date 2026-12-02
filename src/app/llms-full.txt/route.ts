@@ -2,7 +2,9 @@ import { SITE, SERVICE_CATEGORIES, INDUSTRIES } from "@/lib/site";
 import { getAllPosts } from "@/lib/posts";
 import { authorFor } from "@/lib/authors";
 
-export const revalidate = 3600;
+// Rendered per request: as ISR (revalidate = 3600) this route stayed frozen on 26 Nov 2026 and new articles never
+// reached Google. Post reads are already cached for an hour (lib/posts.ts), so this costs no extra Redis calls.
+export const dynamic = "force-dynamic";
 
 /**
  * /llms-full.txt — like /llms.txt but includes the full markdown body of the ~20 latest posts,
