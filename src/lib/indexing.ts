@@ -49,9 +49,14 @@ export async function notifyIndex(paths: string[]): Promise<IndexLogEntry[]> {
   const entries: IndexLogEntry[] = [];
   let indexnow = "skipped";
   try { indexnow = await indexNowNotify(urls); } catch (e) { indexnow = `error: ${(e as Error).message.slice(0, 80)}`; }
+  // Google Indexing API is OFF (owner's call, 9 Dec 2026): the owner requests indexing by hand in Search Console and
+  // gets a WhatsApp ping with the new URL instead. Set GOOGLE_INDEXING_API=on to re-enable. IndexNow (Bing etc.) stays on.
+  const googleOn = process.env.GOOGLE_INDEXING_API === "on";
   for (const url of urls) {
-    let google = "skipped";
-    try { google = await googleNotify(url); } catch (e) { google = `error: ${(e as Error).message.slice(0, 80)}`; }
+    let google = "off (manual request indexing)";
+    if (googleOn) {
+      try { google = await googleNotify(url); } catch (e) { google = `error: ${(e as Error).message.slice(0, 80)}`; }
+    }
     const entry = { at: new Date().toISOString(), url, google, indexnow };
     entries.push(entry);
     try { await db.lpush(LOG, entry); await db.ltrim(LOG, 0, 199); } catch {}

@@ -8,7 +8,8 @@ import { notifyIndex, submitSitemap } from "@/lib/indexing";
 import { ensureCover } from "@/lib/coverGen";
 import { getPost } from "@/lib/posts";
 import { db } from "@/lib/db";
-import { KEYWORD_QUEUE } from "@/lib/site";
+import { KEYWORD_QUEUE, SITE } from "@/lib/site";
+import { sendWhatsApp } from "@/lib/whatsapp";
 import type { Opportunity } from "@/lib/gsc";
 import { hasOldRedis, mergeOldRedis } from "@/lib/mergeOld";
 import { makeShareKit } from "@/lib/social";
@@ -124,6 +125,14 @@ export async function GET(req: NextRequest) {
     await savePost(post);
     await db.set(TREND_LAST_KEY, Date.now());
     await makeShareKit(post).catch(() => null); // LinkedIn / Instagram / WhatsApp / X copy for Admin -> Share kit
+    // The owner requests Google indexing by hand (auto Google pings are off), so ping them on WhatsApp with the URL.
+    if (process.env.OWNER_WHATSAPP) {
+      await sendWhatsApp({ to: process.env.OWNER_WHATSAPP, kind: "article-live", text: `ClickSemrus: naya article live hai
+${post.title}
+${SITE.url}/blog/${post.slug}
+
+Search Console me ye link paste karke "Request indexing" dabao.` }).catch(() => null);
+    }
     created.push(post.slug);
     written++;
     return true;
