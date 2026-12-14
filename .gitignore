@@ -43,3 +43,6 @@ next-env.d.ts
 .vercel
 .env*
 .env*.local
+
+# internal marketing context (repo is public)
+.agents/

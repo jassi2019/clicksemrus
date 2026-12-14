@@ -275,7 +275,7 @@ vercel.json                      Cron schedules
   - `Counter` renders the real number on the server, so crawlers no longer see "0".
   - Lead-form email is optional; the phone is required.
   - Headlines, eyebrows, schema `areaServed` and the free-audit offer say India, not Delhi NCR (pan-India goal). `/locations/*` stay city pages.
-  - The marketing context for the marketing skills is in `.agents/product-marketing.md`.
+  - The marketing context for the marketing skills is in `.agents/product-marketing.md`. It is git-ignored because this repo is public, so it lives only on the owner's PC.
 
 ### WhatsApp
 - Meta Cloud API with a permanent system-user token; owner alert + lead thank-you on every enquiry; named-parameter templates `clicksemrus_lead_alert` / `clicksemrus_thank_you` (text fallback while pending). Test from Admin → Settings.
