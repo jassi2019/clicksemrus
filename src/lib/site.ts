@@ -134,7 +134,7 @@ export const SERVICES: Service[] = [
     headline: "Influencer campaigns measured on sales, not likes",
     description:
       "We match brands with vetted creators across Instagram and YouTube, manage briefs, contracts and content approvals, and track every campaign with UTM links and promo codes.",
-    benefits: ["Vetted creator network across India", "Performance-based deals", "Content rights for ads", "Transparent tracking"],
+    benefits: ["Creators vetted for your niche", "Performance-based deals", "Content rights for ads", "Transparent tracking"],
     deliverables: ["Creator discovery & vetting", "Campaign brief & negotiation", "Content approval workflow", "UTM & promo-code tracking", "Whitelisting for paid amplification", "Campaign report"],
     faqs: [
       { q: "What budget do I need?", a: "Nano and micro creator campaigns start from Rs 50,000; larger celebrity campaigns are quoted per project." },
@@ -182,7 +182,7 @@ export const INDUSTRY_FACTS = {
     { stat: "Week 1", fact: "A paid search campaign can bring its first leads within the first week of going live, because it reaches people already searching for the service." },
     { stat: "8–12 weeks", fact: "Local SEO in Delhi NCR typically shows measurable ranking movement in 8 to 12 weeks, and keeps compounding after that." },
     { stat: "~80%", fact: "On Meta ads, creative is widely considered the biggest lever on performance, so testing hooks and formats matters more than audience tweaks." },
-    { stat: "97%", fact: "The large majority of first-time visitors leave without converting, which is why retargeting and follow-up decide most of the ROI." },
+    { stat: "Most", fact: "The large majority of first-time visitors leave without converting, which is why retargeting and follow-up decide most of the ROI." },
   ],
   services: [
     { stat: "Week 1", fact: "Google and Meta ad campaigns can start generating leads within the first week once conversion tracking is set up correctly." },
@@ -200,7 +200,7 @@ export const INDUSTRY_FACTS = {
 
 export const NAV = [
   { href: "/services", label: "Services" },
-  { href: "/case-studies", label: "Results" },
+  { href: "/case-studies", label: "Our Work" },
   { href: "/industries", label: "Industries" },
   { href: "/pricing", label: "Pricing" },
   { href: "/about", label: "About" },
@@ -677,7 +677,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
       legacy("meta-ads"),
       sub("youtube-ads", "YouTube Ads", "Skippable, bumper and Shorts campaigns that build demand and remarket at scale.", "YouTube Ads that make Delhi NCR remember your brand", "India watches YouTube more than TV. We plan, script and run video campaigns for awareness and performance, from 6-second bumpers to Shorts, with view-based remarketing feeding your Search and Meta funnels.", ["Cheapest reach in India per thousand views", "Audience building for remarketing", "Performance formats with action CTAs", "Creative hooks tested in the first 5 seconds"], ["Audience & placement strategy", "Script and storyboard for ad creatives", "Video production or editing", "Campaign setup: in-stream, Shorts, bumpers", "Brand lift & conversion tracking", "Monthly report"], [{ q: "Do you produce the videos?", a: "Yes, or we cut ads from footage you already have. Short, hook-first edits usually outperform polished long videos." }, { q: "Can YouTube ads drive leads?", a: "Yes, with Video Action campaigns and remarketing. We typically pair YouTube with Search to capture the demand it creates." }], ["youtube ads agency delhi", "video advertising india", "youtube marketing agency"]),
       sub("linkedin-ads", "LinkedIn Ads (B2B)", "Account-based campaigns for B2B, SaaS and professional services.", "LinkedIn Ads that reach decision-makers, not everyone", "For B2B companies in Gurugram and Noida, LinkedIn is where buyers are. We build targeting by title, company and industry, run lead-gen forms and document ads, and sync leads to your CRM.", ["Precise targeting by role and company", "Lower cost per qualified lead than generic platforms", "Thought-leadership and lead-gen formats", "CRM-integrated lead flow"], ["ICP & account list building", "Campaign structure & bidding", "Creative: single image, carousel, document, video", "Lead-gen forms & CRM sync", "Retargeting website visitors", "Monthly pipeline report"], [{ q: "Is LinkedIn too expensive?", a: "CPCs are higher than Google or Meta, but qualified B2B leads are often cheaper when measured against deal size." }, { q: "Do you run organic LinkedIn too?", a: "Yes, through our social media team. Founder-led content and ads together work best." }], ["linkedin ads agency delhi", "b2b marketing agency gurugram", "linkedin lead generation india"]),
-      sub("remarketing", "Remarketing & Retargeting", "Bring back visitors across Google, Meta and YouTube with sequenced offers.", "Remarketing that converts the 97% who did not buy the first time", "Most visitors leave without acting. We build audiences by behaviour, sequence messages across Display, Meta, YouTube and WhatsApp, and cap frequency so your brand stays helpful rather than annoying.", ["Recover abandoned leads and carts", "Lower blended cost per acquisition", "Cross-platform audience sync", "Frequency and creative control"], ["Pixel, CAPI & GA4 audience setup", "Audience segmentation by intent", "Sequenced creative across platforms", "Dynamic product and catalogue ads", "Frequency capping & exclusions", "Incrementality reporting"], [{ q: "Does remarketing feel creepy to customers?", a: "Not when it is capped and sequenced. We limit frequency and move from reminder to offer to social proof rather than repeating one ad." }, { q: "Can I remarket without a large audience?", a: "You need a few hundred visitors a month for it to be worthwhile. We will tell you honestly if it is too early." }], ["retargeting agency delhi", "remarketing services india", "dynamic product ads"]),
+      sub("remarketing", "Remarketing & Retargeting", "Bring back visitors across Google, Meta and YouTube with sequenced offers.", "Remarketing that converts visitors who did not buy the first time", "Most visitors leave without acting. We build audiences by behaviour, sequence messages across Display, Meta, YouTube and WhatsApp, and cap frequency so your brand stays helpful rather than annoying.", ["Recover abandoned leads and carts", "Lower blended cost per acquisition", "Cross-platform audience sync", "Frequency and creative control"], ["Pixel, CAPI & GA4 audience setup", "Audience segmentation by intent", "Sequenced creative across platforms", "Dynamic product and catalogue ads", "Frequency capping & exclusions", "Incrementality reporting"], [{ q: "Does remarketing feel creepy to customers?", a: "Not when it is capped and sequenced. We limit frequency and move from reminder to offer to social proof rather than repeating one ad." }, { q: "Can I remarket without a large audience?", a: "You need a few hundred visitors a month for it to be worthwhile. We will tell you honestly if it is too early." }], ["retargeting agency delhi", "remarketing services india", "dynamic product ads"]),
       sub("marketplace-ads", "Amazon & Marketplace Ads", "Sponsored Products and Brands campaigns that lift marketplace sales profitably.", "Marketplace ads that grow Amazon and Flipkart sales without burning margin", "Marketplaces are pay-to-play. We manage Sponsored Products, Brands and Display, control ACoS with search-term mining and negative keywords, and align ads with listing optimisation for organic lift.", ["Lower ACoS with tighter targeting", "Organic rank lift from ad velocity", "Launch strategy for new SKUs", "Weekly bid and budget control"], ["Account & campaign restructure", "Keyword & ASIN targeting research", "Listing & A+ content recommendations", "Negative keyword & search-term mining", "Weekly bid optimisation", "Monthly ACoS and TACoS report"], [{ q: "Which marketplaces do you manage?", a: "Amazon India, Flipkart and Myntra ads, with listing support for all three." }, { q: "Do you also optimise listings?", a: "We recommend and write listing improvements; ads perform best when the listing converts." }], ["amazon ads agency delhi", "amazon ppc management india", "flipkart ads agency"]),
     ],
   },
@@ -882,7 +882,7 @@ export const LOCATIONS: Location[] = [
     areas: ["Cyber City", "Golf Course Road", "Sohna Road", "Sector 29", "Udyog Vihar", "MG Road", "New Gurugram", "Dwarka Expressway", "Sector 14", "Sushant Lok"],
     industriesHint: "Real estate, SaaS and B2B, D2C brands, gyms and wellness, premium restaurants.",
     faqs: [
-      { q: "Do you work with Gurugram startups?", a: "Yes. Many of our performance marketing and LinkedIn clients are Gurugram-based startups and SaaS companies." },
+      { q: "Do you work with Gurugram startups?", a: "Yes. We run performance marketing and LinkedIn campaigns for startups, with strategy sessions in Gurugram or online." },
       { q: "Can you help with real estate project launches in Gurugram?", a: "Yes. We build landing pages and run qualified lead campaigns for projects on Dwarka Expressway, Golf Course Extension and New Gurugram." },
     ],
   },
@@ -919,7 +919,7 @@ export const LOCATIONS: Location[] = [
     industriesHint: "Real estate, clinics and hospitals, restaurants, coaching institutes, retail.",
     faqs: [
       { q: "Can you target ads only to Ghaziabad?", a: "Yes. We geo-target campaigns to Ghaziabad localities or a radius around your business, so budget is not wasted on Delhi traffic." },
-      { q: "Do you help Ghaziabad real estate projects?", a: "Yes. Raj Nagar Extension and Crossings Republik projects are a regular part of our real estate lead generation work." },
+      { q: "Do you help Ghaziabad real estate projects?", a: "Yes. We run real estate lead generation for projects in Raj Nagar Extension, Crossings Republik and across Ghaziabad." },
     ],
   },
 ];

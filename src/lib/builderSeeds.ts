@@ -41,7 +41,7 @@ async function home(): Promise<PageLayout> {
       background: "mesh",
     }),
     block("stats", { items: stats }),
-    block("services", { eyebrow: "What we do", heading: "Every channel. One goal: growth.", sub: "Pick one service or let us run the full funnel. Every plan includes tracking, a live dashboard and a dedicated growth manager.", pick: [], limit: 9 }),
+    block("services", { eyebrow: "What we do", heading: "Every channel. One goal: growth.", sub: "Pick one service or let us run the full funnel. Every plan includes tracking, reporting and a real human who answers your WhatsApp.", pick: [], limit: 9 }),
     block("features", {
       eyebrow: "Why ClickSemrus",
       heading: "The ClickSemrus difference",
@@ -117,7 +117,7 @@ async function about(): Promise<PageLayout> {
     block("features", {
       eyebrow: "Team principles",
       heading: "Small team, senior hands",
-      sub: "Strategists who have run budgets in-house, creators who ship daily, and certified Google and Meta specialists, technical SEOs and developers.",
+      sub: "Strategists who have run budgets in-house, creators who ship daily, Google and Meta ads specialists, technical SEOs and developers.",
       columns: "4",
       style: "cards",
       background: "dark",
@@ -182,7 +182,7 @@ async function pricing(): Promise<PageLayout> {
         { q: "How and when do I pay?", a: "Monthly in advance by bank transfer or UPI against a GST invoice. Project work such as websites is 50% to start and 50% on launch." },
       ],
     }),
-    block("work", { heading: "What these plans built", sub: "Live sites, stores and campaigns delivered under Starter, Growth and project engagements.", pick: [], limit: 3 }),
+    block("work", { heading: "What these plans built", sub: "Live sites, stores and campaigns we have delivered. Open any of them.", pick: [], limit: 3 }),
     block("cta", { headline: "Need a custom quote?", sub: "Share your goals and budget. You will get a proposal within 24 hours." }),
   ]);
 }

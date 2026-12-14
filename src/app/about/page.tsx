@@ -138,7 +138,7 @@ export default async function About() {
           <Reveal variant="right">
             <span className="eyebrow">Team principles</span>
             <h2 className="font-display text-3xl md:text-5xl font-extrabold mt-4 leading-[1.05]">Small team, <span className="text-[#8b84ff]">senior hands</span></h2>
-            <p className="text-muted mt-5 text-lg leading-relaxed">Strategists who have run budgets in-house, creators who ship daily, and certified Google and Meta specialists, technical SEOs and developers. Everyone on your account can explain every number in your report.</p>
+            <p className="text-muted mt-5 text-lg leading-relaxed">Strategists who have run budgets in-house, creators who ship daily, Google and Meta ads specialists, technical SEOs and developers. Everyone on your account can explain every number in your report.</p>
             <div className="grid grid-cols-2 gap-4 mt-8">
               {[
                 { v: 7, s: "", l: "days from signing to live campaigns" },

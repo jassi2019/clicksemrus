@@ -133,7 +133,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
           <Reveal variant="right">
             <span className="eyebrow">The playbook</span>
             <h2 className="font-display text-3xl md:text-5xl font-extrabold mt-4 leading-[1.05]">Channels that work for {lower}</h2>
-            <p className="text-muted mt-4 text-lg leading-relaxed">We have run these channels for {lower} brands in Delhi NCR and know the benchmarks, the creative formats and the compliance rules. This is the mix we usually start with.</p>
+            <p className="text-muted mt-4 text-lg leading-relaxed">These are the benchmarks, creative formats and compliance rules we plan {lower} campaigns around. This is the mix we usually start with.</p>
             <ul className="mt-8 grid gap-3">
               {ind.channels.map((c, i) => (
                 <li key={c} className="card !transform-none p-4 flex gap-4 items-center">

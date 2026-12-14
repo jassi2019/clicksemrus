@@ -276,6 +276,12 @@ vercel.json                      Cron schedules
   - Lead-form email is optional; the phone is required.
   - Headlines, eyebrows, schema `areaServed` and the free-audit offer say India, not Delhi NCR (pan-India goal). `/locations/*` stay city pages.
   - The marketing context for the marketing skills is in `.agents/product-marketing.md`. It is git-ignored because this repo is public, so it lives only on the owner's PC.
+- **Only real claims (14 Dec 2026, owner's rule):** the site shows nothing that cannot be backed. Changes:
+  - Removed the made-up "Results" grid (3.8x ROAS, 74 calls, -52%, 210K, +312%, 4.1%), "50+ brands scaled" (now the real `WORK.length` live projects), "certified" specialists, "dedicated growth manager on every plan", and unbacked client-type claims (Gurugram SaaS, Ghaziabad real estate, industries "we have run").
+  - The default stats are now service promises (7 days to launch, 2h reply).
+  - The nav item "Results" is now "Our Work".
+  - Before adding any number, testimonial or client claim, get proof from the owner.
+  - Google Business Profile verification is pending; real reviews show automatically once `reviews:google` is filled.
 
 ### WhatsApp
 - Meta Cloud API with a permanent system-user token; owner alert + lead thank-you on every enquiry; named-parameter templates `clicksemrus_lead_alert` / `clicksemrus_thank_you` (text fallback while pending). Test from Admin → Settings.

@@ -114,7 +114,7 @@ export default async function Home() {
           <Reveal className="max-w-4xl">
             <span className="eyebrow">What we do</span>
             <h2 className="font-display text-3xl md:text-5xl font-extrabold text-balance mt-5 leading-[1.02]">Every channel. One goal: <span className="gradient-text">growth.</span></h2>
-            <p className="text-muted mt-5 text-lg">Pick one service or let us run the full funnel. Every plan includes tracking, a live dashboard and a dedicated growth manager.</p>
+            <p className="text-muted mt-5 text-lg">Pick one service or let us run the full funnel. Every plan includes tracking, reporting and a real human who answers your WhatsApp.</p>
           </Reveal>
           <AutoScrollRow className="svc-row grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6 mt-10 sm:mt-14" speed={42}>
             {SERVICES.map((s, i) => (
@@ -145,7 +145,7 @@ export default async function Home() {
             <p className="text-muted mt-5 text-lg">We built the agency we wished we could hire: fast, transparent and judged on revenue.</p>
             <div className="flex flex-wrap gap-3 mt-8">
               {realReviews && <span className="card !transform-none px-5 py-3 inline-flex items-center gap-2 font-bold"><Star size={18} className="text-sun" fill="currentColor" /> {reviews.rating.toFixed(1)} ★ client rating</span>}
-              <span className="card !transform-none px-5 py-3 inline-flex items-center gap-2 font-bold"><Award size={18} className="text-brand" /> 50+ brands scaled</span>
+              <span className="card !transform-none px-5 py-3 inline-flex items-center gap-2 font-bold"><Award size={18} className="text-brand" /> {WORK.length} live projects you can open</span>
             </div>
           </Reveal>
           <div className="grid gap-4">

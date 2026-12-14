@@ -16,7 +16,7 @@ export const HERO_DEFAULT: HeroContent = {
   headlineAccent: "impossible to ignore.",
   sub: "SEO, social, ads, content and websites, built around one number: revenue. Reports in rupees, not likes.",
   primaryCta: "Get a Free Growth Audit",
-  secondaryCta: "See Results",
+  secondaryCta: "See Our Work",
 };
 
 /** Lightweight hero for mobile, reduced-motion and the first idle frame: same message as the 3D scene, no canvas. */

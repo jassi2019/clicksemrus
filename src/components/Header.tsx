@@ -8,7 +8,7 @@ import Logo from "./Logo";
 import ServiceIcon from "./ServiceIcon";
 
 const QUICK_LINKS = [
-  { href: "/case-studies", label: "Results" },
+  { href: "/case-studies", label: "Our Work" },
   { href: "/industries", label: "Industries" },
   { href: "/pricing", label: "Pricing" },
   { href: "/contact", label: "Free audit" },

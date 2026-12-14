@@ -260,7 +260,7 @@ export default async function Pricing() {
         </div>
       </section>
 
-      <RelatedWork items={WORK} limit={3} title="What these plans built" sub="Live sites, stores and campaigns delivered under Starter, Growth and project engagements. Open any of them." />
+      <RelatedWork items={WORK} limit={3} title="What these plans built" sub="Live sites, stores and campaigns we have delivered. Open any of them." />
 
       <CTA title="Need a custom quote?" sub="Share your goals and budget. You will get a proposal within 24 hours." />
     </>

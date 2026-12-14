@@ -37,14 +37,14 @@ export const BLOCKS: Block[] = [
   { page: "home", key: "heroHeadlineAccent", label: "Hero headline (line 2, gradient)", kind: "text", default: "impossible to ignore." },
   { page: "home", key: "heroSub", label: "Hero subheadline", kind: "textarea", default: "SEO, social, ads, content and websites, built around one number: revenue. Reports in rupees, not likes." },
   { page: "home", key: "heroPrimaryCta", label: "Primary CTA label", kind: "text", default: "Get a Free Growth Audit" },
-  { page: "home", key: "heroSecondaryCta", label: "Secondary CTA label", kind: "text", default: "See Results" },
+  { page: "home", key: "heroSecondaryCta", label: "Secondary CTA label", kind: "text", default: "See Our Work" },
   {
     page: "home",
     key: "stats",
     label: "Headline stats (4 items)",
     kind: "list",
     hint: "One per line as value|label, e.g. 3.2x|Average ROAS on paid campaigns. The number animates; the suffix (x, %, +, h) is kept.",
-    default: ["3.2x|Average ROAS on paid campaigns", "180%|Average organic traffic growth in 6 months", "50+|Brands scaled across India", "24h|Trend-to-creative turnaround"],
+    default: ["7|Days from signing to live campaigns", "2h|Reply time on business days", "30 min|Free strategy call, no pitch deck", "24h|Trend-to-creative turnaround"],
   },
 
   /* ---------------------------------------------------------------- about */
