@@ -264,6 +264,19 @@ vercel.json                      Cron schedules
 - **Blog sidebar form:** `LeadForm compact` is the one-column sidebar variant (name, +91 phone, email, service select, consent, full-width button) inside the dark `.lead-side` card; the article grid is `minmax(0,1fr) + 320px`. Never put the full form in the sidebar again.
 - **Window scroll (important):** `<html>` is the scrolling element — do **not** put `h-full`/fixed height on `<html>`, and keep `overflow-x: hidden` on `html`, never on `body`. If `<html>` is height-capped while `<body>` grows, the body silently becomes a nested scroll container: `window.scrollY` stays ~0, the page clamps early, and `<Link>` clicks + scroll-driven reveal/header feel "dead". `<body>` uses `min-h-screen` only.
 
+- **SEO and lead fixes (14 Dec 2026, from the audit):** Search Console showed that every click so far came from Bigg Boss and film news; marketing pages had never ranked. Changes:
+  - The 9 off-topic celebrity posts the keyword writer made in Nov (`REMOVED_SLUGS` in `lib/posts.ts`) now 404 and are left out of every list, the sitemap, llms.txt and interlinks. They stay in Redis and in the admin.
+  - Articles no longer interlink noindexed trend news.
+  - Placeholder seed reviews no longer show on the home page, and neither do the rating badge or the Review/AggregateRating schema. These appear only when real Google reviews are in Redis (`reviews:google`).
+  - Public blog categories are marketing only (`DM_BLOG_CATEGORIES`); the 7 news categories now 404 and are out of the sitemap.
+  - `pageMeta` uses an absolute title when the title already has the brand, which fixes 61 "| ClickSemrus | ClickSemrus" titles.
+  - Sitemap static pages carry no fake `lastModified: now`.
+  - Blog links point at the final service URLs, so they no longer go through 308s.
+  - `Counter` renders the real number on the server, so crawlers no longer see "0".
+  - Lead-form email is optional; the phone is required.
+  - Headlines, eyebrows, schema `areaServed` and the free-audit offer say India, not Delhi NCR (pan-India goal). `/locations/*` stay city pages.
+  - The marketing context for the marketing skills is in `.agents/product-marketing.md`.
+
 ### WhatsApp
 - Meta Cloud API with a permanent system-user token; owner alert + lead thank-you on every enquiry; named-parameter templates `clicksemrus_lead_alert` / `clicksemrus_thank_you` (text fallback while pending). Test from Admin → Settings.
 

@@ -208,6 +208,8 @@ export const NAV = [
 ];
 
 export const BLOG_CATEGORIES = ["Trending", "Sports", "Entertainment", "Business", "Technology", "Education", "India News", "SEO", "Social Media", "Paid Ads", "Content", "Branding", "Web"] as const;
+/** Public category pages, chips and sitemap: digital marketing only (news categories stay admin-side). */
+export const DM_BLOG_CATEGORIES = ["SEO", "Social Media", "Paid Ads", "Content", "Branding", "Web"] as const;
 
 /**
  * Curated high-value comparison/guide topics (best / top / vs / how-to / cost) for the
@@ -311,7 +313,7 @@ export const INDUSTRIES: Industry[] = [
     slug: "retail-ecommerce",
     name: "Retail & E-Commerce",
     short: "D2C brands, marketplace sellers and offline stores that want online orders.",
-    headline: "Digital marketing for retail and e-commerce brands in Delhi NCR",
+    headline: "Digital marketing for retail and e-commerce brands in India",
     description:
       "From Lajpat Nagar boutiques going online to D2C brands shipping across India, we build full-funnel systems: product feeds, Shopping and Meta catalogue ads, abandoned-cart recovery and SEO for category pages, all tracked to revenue.",
     painPoints: ["Ad spend rising but ROAS flat or falling", "Marketplace commissions eating margins, no owned channel", "Traffic arrives but carts get abandoned"],
@@ -341,7 +343,7 @@ export const INDUSTRIES: Industry[] = [
     slug: "healthcare-clinics",
     name: "Healthcare & Clinics",
     short: "Dental, dermatology, IVF, physiotherapy and multi-speciality clinics looking for patient enquiries.",
-    headline: "Patient-acquisition marketing for clinics and hospitals in Delhi NCR",
+    headline: "Patient-acquisition marketing for clinics and hospitals in India",
     description:
       "Patients search before they book. We get your clinic ranking on Google Maps for treatment keywords, run compliant Google and Meta campaigns and set up WhatsApp appointment flows, so the front desk gets real enquiries, not just impressions.",
     painPoints: ["Competitors outrank you on Google Maps for your own treatments", "High cost per lead from generic ads", "Reviews are few, old or unanswered"],
@@ -356,7 +358,7 @@ export const INDUSTRIES: Industry[] = [
     slug: "education-coaching",
     name: "Education & Coaching",
     short: "Coaching institutes, schools, ed-tech and skill academies that need admissions.",
-    headline: "Admission-focused marketing for coaching institutes and ed-tech in Delhi NCR",
+    headline: "Admission-focused marketing for coaching institutes and ed-tech in India",
     description:
       "Exam seasons, batch launches and counselling calls all have a calendar. We plan campaigns around it: Search ads on course keywords, YouTube and reels featuring faculty, WhatsApp nurture for enquiries and landing pages that convert parents and students.",
     painPoints: ["Enquiries spike only in admission season", "Low show-up rate from online enquiries", "Hard to stand out among hundreds of institutes"],
@@ -636,9 +638,9 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     slug: "seo",
     name: "SEO & Search",
     short: "Rank for the searches that bring customers: local, technical, on-page and links.",
-    tagline: "Own page one for your category in Delhi NCR.",
+    tagline: "Own page one for your category in India.",
     icon: "Search",
-    headline: "SEO services in Delhi NCR that compound every month",
+    headline: "SEO services in India that compound every month",
     description:
       "Search is the highest-intent channel you have. Our SEO team fixes what blocks Google, maps keywords to buyer intent, builds authority with links and tracks rankings that actually bring enquiries.",
     legacy: "seo",
@@ -662,7 +664,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     short: "Google, Meta, YouTube, LinkedIn and marketplace ads engineered for cost per lead.",
     tagline: "Leads from week one, scaled on profit.",
     icon: "MousePointerClick",
-    headline: "Performance marketing in Delhi NCR that reports in rupees",
+    headline: "Performance marketing in India that reports in rupees",
     description:
       "We run paid media like a P&L. Conversion tracking first, creative testing every week, budgets moved to what converts, and a dashboard you can open any time to see cost per lead and ROAS.",
     keywords: ["performance marketing agency delhi", "ppc agency delhi ncr", "paid ads agency gurugram"],
@@ -685,7 +687,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     short: "Instagram, LinkedIn, YouTube and creator content that builds a brand people follow.",
     tagline: "Content people actually watch, posted within 24 hours of the trend.",
     icon: "Share2",
-    headline: "Social media marketing in Delhi NCR that grows followers and sales",
+    headline: "Social media marketing in India that grows followers and sales",
     description:
       "From reels and carousels to founder-led LinkedIn posts and creator collaborations, we plan, shoot, edit and publish content that builds community and drives enquiries, with a trend desk that reacts the same day.",
     legacy: "social-media-marketing",
@@ -709,7 +711,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     short: "Fast, conversion-focused websites and landing pages on Next.js, WordPress and Shopify.",
     tagline: "Websites that load fast and convert faster.",
     icon: "Code2",
-    headline: "Web design and development in Delhi NCR built for conversions",
+    headline: "Web design and development in India built for conversions",
     description:
       "Your website is your hardest-working salesperson. We design and build sites with clear messaging, strong calls to action, Core Web Vitals in the green and SEO baked in from the first wireframe.",
     legacy: "web-design-development",
@@ -732,7 +734,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     short: "Shopify and WooCommerce stores, marketplace growth and retention for D2C brands.",
     tagline: "From first order to repeat customer.",
     icon: "ShoppingBag",
-    headline: "E-commerce marketing and development for D2C brands in Delhi NCR",
+    headline: "E-commerce marketing and development for D2C brands in India",
     description:
       "We build stores that convert, run catalogue ads that scale, and set up the retention flows that make a D2C brand profitable. One team for store, ads, marketplaces and CRM.",
     keywords: ["ecommerce agency delhi", "d2c marketing agency india", "shopify agency gurugram"],
@@ -754,7 +756,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     short: "Identity, ad creatives, packaging and motion that make your brand unforgettable.",
     tagline: "Brands people remember, creatives people click.",
     icon: "Sparkles",
-    headline: "Branding and creative agency in Delhi NCR",
+    headline: "Branding and creative agency in India",
     description:
       "Great marketing starts with a clear brand and ends with creative that performs. We craft identities, messaging and creative systems that work everywhere, from Instagram grids to billboards in Gurugram.",
     legacy: "branding-creative",
@@ -777,7 +779,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     short: "WhatsApp, email, chatbots and CRM pipelines that follow up every lead automatically.",
     tagline: "No lead left waiting.",
     icon: "MessageCircle",
-    headline: "Marketing automation and CRM setup for growing businesses in Delhi NCR",
+    headline: "Marketing automation and CRM setup for growing businesses in India",
     description:
       "Leads go cold in minutes. We connect your forms, ads and WhatsApp to a CRM, automate first replies and nurture sequences, and give your sales team a pipeline they actually use.",
     keywords: ["marketing automation agency delhi", "whatsapp automation india", "crm setup gurugram"],

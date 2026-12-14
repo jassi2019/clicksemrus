@@ -113,7 +113,7 @@ export default function LeadForm({ compact = false, source = "" }: { compact?: b
             aria-label="Mobile number"
           />
         </div>
-        <input required name="email" placeholder="Work email" className="input" type="email" autoComplete="email" maxLength={120} aria-label="Email address" />
+        <input name="email" placeholder="Email (optional)" className="input" type="email" autoComplete="email" maxLength={120} aria-label="Email address" />
         <div className="relative">
           <select aria-label="What do you need help with?" className="input appearance-none pr-10 cursor-pointer" value={services[0] ?? ""} onChange={(e) => setServices(e.target.value ? [e.target.value] : [])}>
             <option value="">What do you need help with?</option>
@@ -157,7 +157,7 @@ export default function LeadForm({ compact = false, source = "" }: { compact?: b
           />
         </div>
       </div>
-      <input required name="email" placeholder="Work email" className="input" type="email" autoComplete="email" maxLength={120} aria-label="Email address" />
+      <input name="email" placeholder="Email (optional)" className="input" type="email" autoComplete="email" maxLength={120} aria-label="Email address" />
 
       <fieldset>
         <legend className="text-xs font-semibold text-muted mb-2">What do you need help with?</legend>

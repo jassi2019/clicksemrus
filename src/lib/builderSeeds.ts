@@ -28,7 +28,7 @@ async function home(): Promise<PageLayout> {
     const s = parseStat(value);
     return { value: s.value, suffix: s.suffix, label: label || value };
   });
-  return layout("home", "Home", `${SITE.name} | Digital Marketing Agency in Delhi NCR That Delivers ROI`, SITE.description, [
+  return layout("home", "Home", `${SITE.name} | Digital Marketing Agency in India That Delivers ROI`, SITE.description, [
     block("hero", {
       eyebrow: c.get("heroEyebrow"),
       headline: c.get("heroHeadline"),
@@ -73,7 +73,7 @@ async function home(): Promise<PageLayout> {
     block("leadForm", {
       eyebrow: "Free growth audit",
       heading: "Find out exactly where you are losing customers.",
-      sub: "Within 48 hours you get a written audit of your website, SEO, social and ads, with a prioritised 90-day plan. Worth Rs 10,000. Free for Delhi NCR businesses this month.",
+      sub: "Within 48 hours you get a written audit of your website, SEO, social and ads, with a prioritised 90-day plan. Worth Rs 10,000, free for businesses anywhere in India.",
       source: "/#audit",
       points: [{ text: "Website conversion and speed review" }, { text: "Keyword gaps vs your top 3 competitors" }, { text: "Ad account waste analysis" }, { text: "Social content scorecard" }],
       background: "tint",
@@ -195,7 +195,7 @@ async function contact(): Promise<PageLayout> {
     block("leadForm", {
       eyebrow: "Request a free audit",
       heading: "Tell us about your business",
-      sub: "We reply within 2 business hours. Worth Rs 10,000, free for Delhi NCR businesses this month.",
+      sub: "We reply within 2 business hours. Worth Rs 10,000, free for businesses anywhere in India.",
       source: "/contact",
       points: [{ text: `Email: ${SITE.email}` }, { text: `Phone: ${SITE.phone}` }, { text: `Based in ${SITE.address}, serving clients across India and abroad` }],
       background: "none",
@@ -216,13 +216,13 @@ async function contact(): Promise<PageLayout> {
 async function services(): Promise<PageLayout> {
   const c = await getContent("services");
   const total = SERVICE_CATEGORIES.reduce((n, cat) => n + cat.subs.length, 0);
-  return layout("services", "Services hub", "Digital Marketing Services in Delhi NCR | SEO, Ads, Social, Web, E-commerce", `Explore ${SITE.name} services: SEO and search, paid ads, social media and content, web development, e-commerce, creative and branding, automation and CRM for businesses in Delhi NCR.`, [
+  return layout("services", "Services hub", "Digital Marketing Services in India | SEO, Ads, Social, Web, E-commerce", `Explore ${SITE.name} services: SEO and search, paid ads, social media and content, web development, e-commerce, creative and branding, automation and CRM for businesses in Delhi NCR.`, [
     block("hero", { eyebrow: "Services", headline: c.get("headline"), headlineAccent: c.get("headlineAccent"), sub: c.get("intro").replace("{total}", String(total)), primaryLabel: "Get a free audit", primaryHref: "/contact", secondaryLabel: "See pricing", secondaryHref: "/pricing" }),
     block("services", { eyebrow: "", heading: "", sub: "", pick: [], limit: 9 }),
     block("features", {
       eyebrow: "Which channel first?",
       heading: "Match the channel to the goal, not the trend",
-      sub: "Most Delhi NCR businesses should not start everywhere at once. Here is how we decide on the first call.",
+      sub: "Most businesses should not start everywhere at once. Here is how we decide on the first call.",
       columns: "3",
       style: "numbered",
       background: "tint",

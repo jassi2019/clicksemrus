@@ -41,7 +41,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const { post, all } = await resolve(slug);
   if (!post) notFound();
-  const linkCandidates = all.filter((p) => p.slug !== post.slug).slice(0, 40);
+  const linkCandidates = all.filter(isDmPost).filter((p) => p.slug !== post.slug).slice(0, 40); // never link to noindexed trend news
   const html = renderMarkdown(interlinkPosts(post.content, linkCandidates, 2));
   const toc = extractHeadings(post.content);
   const rel = related(all.filter(isDmPost), post, 3);
@@ -143,7 +143,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
             <div className="card p-5">
               <h3 className="font-semibold">Explore services</h3>
               <ul className="mt-3 text-sm space-y-2">
-                {[["SEO Services", "/services/seo"], ["Social Media Marketing", "/services/social-media-marketing"], ["Meta Ads", "/services/meta-ads"], ["Google Ads", "/services/google-ads-ppc"], ["Content Marketing", "/services/content-marketing"]].map(([n, h]) => (
+                {[["SEO Services", "/services/seo"], ["Social Media Marketing", "/services/social-media-marketing"], ["Meta Ads", "/services/paid-ads/meta-ads"], ["Google Ads", "/services/paid-ads/google-ads-ppc"], ["Content Marketing", "/services/social-media-marketing/content-marketing"]].map(([n, h]) => (
                   <li key={h}><Link href={h} className="flex items-center justify-between text-muted hover:text-fg">{n} <ArrowRight size={14} /></Link></li>
                 ))}
               </ul>

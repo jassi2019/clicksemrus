@@ -39,7 +39,7 @@ export function composeKeywordPost(o: Opportunity, date = new Date()): Post {
     best: `${topic}: How to Choose Right (Checklist + Red Flags)`,
     vs: `${topic}: Which One Should Your Business Pick?`,
     what: `${topic}? A Plain-English Answer for Business Owners`,
-    general: `${topic}: The Complete Guide for Businesses in Delhi NCR and India`,
+    general: `${topic}: The Complete Guide for Businesses in India`,
   };
   const title = titles[intent];
   const category = /seo|google|rank|keyword|backlink/.test(q) ? "SEO" : /instagram|social|reel|facebook|linkedin|youtube/.test(q) ? "Social Media" : /ads|ppc|meta|campaign|roas|cpc/.test(q) ? "Paid Ads" : /website|landing|shopify|wordpress|web/.test(q) ? "Web" : /brand|logo|creative|design/.test(q) ? "Branding" : "Content";

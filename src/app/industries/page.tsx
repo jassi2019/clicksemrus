@@ -20,7 +20,7 @@ export default function IndustriesPage() {
       <section className="container-x pt-16 md:pt-24 pb-10 max-w-3xl">
         <p className="eyebrow">Industries</p>
         <h1 className="font-display text-4xl md:text-6xl font-bold mt-3">Built for businesses across every sector</h1>
-        <p className="text-muted text-lg mt-5">Every industry buys differently. We bring playbooks, benchmarks and creative formats that already work for businesses like yours in Delhi NCR.</p>
+        <p className="text-muted text-lg mt-5">Every industry buys differently. We bring playbooks, benchmarks and creative formats that already work for businesses like yours across India.</p>
       </section>
       <section className="container-x grid sm:grid-cols-2 lg:grid-cols-3 gap-6 pb-16">
         {INDUSTRIES.map((ind, i) => (

@@ -54,7 +54,7 @@ export async function GET(req: NextRequest) {
           </div>
           <div style={{ display: "flex", fontSize, fontWeight: 800, lineHeight: 1.08, letterSpacing: -1.5, maxWidth: 1000, textShadow: "0 6px 30px rgba(0,0,0,0.35)" }}>{title}</div>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: 24, color: "rgba(255,255,255,0.75)" }}>
-            <span>Digital Marketing Agency · Delhi NCR</span>
+            <span>Digital Marketing Agency · India</span>
             <span>clicksemrus.vercel.app/blog</span>
           </div>
         </div>

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Flame } from "lucide-react";
-import { SITE, BLOG_CATEGORIES } from "@/lib/site";
+import { SITE, DM_BLOG_CATEGORIES as BLOG_CATEGORIES } from "@/lib/site";
 import { pageMeta, breadcrumbJsonLd } from "@/lib/seo";
 import { getAllPosts, isDmPost } from "@/lib/posts";
 import { slugify } from "@/lib/markdown";

@@ -90,7 +90,7 @@ export const BLOCK_DEFS: Record<BlockType, BlockDef> = {
     group: "Layout",
     description: "Big headline with gradient word, subline and two buttons.",
     defaults: {
-      eyebrow: "Digital Marketing Agency · Delhi NCR",
+      eyebrow: "Digital Marketing Agency · India",
       headline: "Make your brand",
       headlineAccent: "impossible to ignore.",
       sub: "SEO, social, ads, content and websites, built around one number: revenue.",

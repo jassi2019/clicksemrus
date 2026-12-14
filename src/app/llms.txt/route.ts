@@ -17,7 +17,7 @@ export async function GET() {
 
 > ${SITE.description}
 
-${SITE.name} is a results-driven digital marketing agency based in ${SITE.city}, India. It offers SEO, social media marketing, Google and Meta ads, content marketing, web design and development, and branding, and publishes a daily news and marketing blog. Contact: ${SITE.email}, ${SITE.phone}.
+${SITE.name} is a results-driven digital marketing agency based in ${SITE.city}, India. It offers SEO, social media marketing, Google and Meta ads, content marketing, web design and development, and branding, and publishes a practical digital-marketing guide for Indian businesses every other day. Contact: ${SITE.email}, ${SITE.phone}.
 
 ## Services
 ${SERVICE_CATEGORIES.map((c) => L(c.name, `/services/${c.slug}`, c.short || undefined)).join("\n")}

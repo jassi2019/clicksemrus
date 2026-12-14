@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { BLOG_CATEGORIES, SITE } from "@/lib/site";
+import { DM_BLOG_CATEGORIES as BLOG_CATEGORIES, SITE } from "@/lib/site";
 import { pageMeta, breadcrumbJsonLd } from "@/lib/seo";
 import { getAllPosts, isDmPost } from "@/lib/posts";
 import { slugify } from "@/lib/markdown";

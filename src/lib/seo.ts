@@ -17,7 +17,8 @@ export function pageMeta(opts: {
   const url = `${SITE.url}${opts.path}`;
   const image = opts.image || `${SITE.url}/opengraph-image`;
   return {
-    title: opts.title,
+    // the layout template appends "| ClickSemrus"; a title that already names the brand must skip it
+    title: opts.title.includes(SITE.name) ? { absolute: opts.title } : opts.title,
     description: opts.description,
     keywords: opts.keywords,
     alternates: {
@@ -107,7 +108,7 @@ export const serviceJsonLd = (s: { name: string; description: string; slug: stri
   description: s.description,
   serviceType: s.name,
   provider: { "@id": `${SITE.url}/#organization` },
-  areaServed: "Delhi NCR, India",
+  areaServed: { "@type": "Country", name: "India" },
   url: `${SITE.url}${path || `/services/${s.slug}`}`,
 });
 

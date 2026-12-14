@@ -127,7 +127,7 @@ export default async function ServicePageTemplate({ s, category, path }: { s: Su
                 </span>
               ))}
             </nav>
-            <span className="eyebrow"><ServiceIcon name={icon} size={12} /> {category ? category.name : "Service"} · Delhi NCR</span>
+            <span className="eyebrow"><ServiceIcon name={icon} size={12} /> {category ? category.name : "Service"} · India</span>
             <h1 className="font-display text-4xl md:text-6xl font-extrabold mt-5 leading-[1.02]">{s.headline}</h1>
             <p className="text-muted text-lg mt-6 leading-relaxed max-w-2xl">{s.description}</p>
             <div className="flex gap-3 mt-8 flex-wrap">
@@ -280,7 +280,7 @@ export default async function ServicePageTemplate({ s, category, path }: { s: Su
       </section>
 
       {/* related work */}
-      <RelatedWork items={work} limit={3} title={`${s.name} work you can open right now`} sub="Live sites and stores we built or grow for Delhi NCR brands. Hover to scroll, tap for a full preview." />
+      <RelatedWork items={work} limit={3} title={`${s.name} work you can open right now`} sub="Live sites and stores we built or grow for Indian brands. Hover to scroll, tap for a full preview." />
 
       {/* faq + sidebar */}
       <section id="faq" className="section-tint py-16 md:py-24 scroll-mt-28">
@@ -325,7 +325,7 @@ export default async function ServicePageTemplate({ s, category, path }: { s: Su
             <h2 className="font-display text-3xl md:text-5xl font-extrabold mt-4 leading-[1.05]">See exactly where {lower} can grow your business</h2>
             <p className="text-muted mt-5 text-lg leading-relaxed">Within 48 hours you get a written review of your current setup, the gaps against your top competitors and a prioritised 90-day plan. No obligation.</p>
             <ul className="mt-8 grid gap-3">
-              {["Honest view on whether this channel fits your goal", "Benchmarks for your category in Delhi NCR", "Quick wins you can ship this month", "A clear quote with no hidden add-ons"].map((x) => (
+              {["Honest view on whether this channel fits your goal", "Benchmarks for your category in India", "Quick wins you can ship this month", "A clear quote with no hidden add-ons"].map((x) => (
                 <li key={x} className="flex gap-3 items-center font-medium"><span className="w-7 h-7 rounded-full bg-[#0b0b14] text-white grid place-items-center text-sm font-black">✓</span>{x}</li>
               ))}
             </ul>

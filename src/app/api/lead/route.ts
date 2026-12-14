@@ -60,7 +60,7 @@ export async function POST(req: NextRequest) {
     const message = str(b.message, 2000);
 
     if (!name) return NextResponse.json({ ok: false, error: "Please enter your name." }, { status: 400 });
-    if (!email || !EMAIL_RE.test(email)) return NextResponse.json({ ok: false, error: "Please enter a valid email." }, { status: 400 });
+    if (email && !EMAIL_RE.test(email)) return NextResponse.json({ ok: false, error: "Please enter a valid email." }, { status: 400 });
     if (!phone) return NextResponse.json({ ok: false, error: "Please enter a valid 10-digit Indian mobile number." }, { status: 400 });
     if (!consent) return NextResponse.json({ ok: false, error: "Please agree to be contacted." }, { status: 400 });
     if (website && !/^https?:\/\/|^[a-z0-9-]+(\.[a-z0-9-]+)+/i.test(website)) return NextResponse.json({ ok: false, error: "Website looks invalid." }, { status: 400 });

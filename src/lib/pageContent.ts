@@ -32,7 +32,7 @@ export const CONTENT_PAGES: ContentPage[] = [
 
 export const BLOCKS: Block[] = [
   /* ---------------------------------------------------------------- home */
-  { page: "home", key: "heroEyebrow", label: "Hero eyebrow", kind: "text", default: "Digital Marketing Agency · Delhi NCR" },
+  { page: "home", key: "heroEyebrow", label: "Hero eyebrow", kind: "text", default: "Digital Marketing Agency · India" },
   { page: "home", key: "heroHeadline", label: "Hero headline (line 1)", kind: "text", default: "Make your brand" },
   { page: "home", key: "heroHeadlineAccent", label: "Hero headline (line 2, gradient)", kind: "text", default: "impossible to ignore." },
   { page: "home", key: "heroSub", label: "Hero subheadline", kind: "textarea", default: "SEO, social, ads, content and websites, built around one number: revenue. Reports in rupees, not likes." },
@@ -107,7 +107,7 @@ export const BLOCKS: Block[] = [
 
   /* ---------------------------------------------------------------- services hub */
   { page: "services", key: "headline", label: "Headline (line 1)", kind: "text", default: "Full-funnel digital marketing services in" },
-  { page: "services", key: "headlineAccent", label: "Headline (gradient part)", kind: "text", default: "Delhi NCR" },
+  { page: "services", key: "headlineAccent", label: "Headline (gradient part)", kind: "text", default: "India" },
   {
     page: "services",
     key: "intro",

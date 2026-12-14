@@ -56,7 +56,7 @@ export default async function Contact() {
           <Reveal className="lg:col-span-3">
             <div className="card p-6 md:p-8 !transform-none">
               <h2 className="font-display text-2xl font-bold">Request a free audit</h2>
-              <p className="text-muted text-sm mt-1 mb-6">We reply within 2 business hours. Worth Rs 10,000, free for Delhi NCR businesses this month.</p>
+              <p className="text-muted text-sm mt-1 mb-6">We reply within 2 business hours. Worth Rs 10,000, free for businesses anywhere in India.</p>
               <LeadForm source="/contact" />
             </div>
           </Reveal>

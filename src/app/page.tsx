@@ -73,6 +73,7 @@ export default async function Home() {
     getContent("home"),
   ]);
   const latest = posts.filter((p) => p.source !== "trend").slice(0, 3); // digital-marketing articles only
+  const realReviews = reviews.source === "google";
   const hero = {
     eyebrow: content.get("heroEyebrow"),
     headline: content.get("heroHeadline"),
@@ -89,7 +90,8 @@ export default async function Home() {
 
   return (
     <>
-      <JsonLd data={[faqJsonLd(FAQS), reviewJsonLd(reviews)]} />
+      {/* review stars/schema only from real Google reviews; the seed set is placeholder text */}
+      <JsonLd data={[faqJsonLd(FAQS), ...(realReviews ? [reviewJsonLd(reviews)] : [])]} />
 
       {/* 3D scroll-through hero */}
       <ScrollSceneLoader hero={hero} reel={{ thumb: LOCAL_REELS[0].thumb, video: LOCAL_REELS[0].video, likes: 2400, comments: 86, caption: "Brand reel" }} />
@@ -142,7 +144,7 @@ export default async function Home() {
             <h2 className="font-display text-3xl md:text-4xl font-extrabold text-balance mt-5 leading-[1.05]">The ClickSemrus <span className="gradient-text">difference</span></h2>
             <p className="text-muted mt-5 text-lg">We built the agency we wished we could hire: fast, transparent and judged on revenue.</p>
             <div className="flex flex-wrap gap-3 mt-8">
-              <span className="card !transform-none px-5 py-3 inline-flex items-center gap-2 font-bold"><Star size={18} className="text-sun" fill="currentColor" /> {reviews.rating.toFixed(1)} ★ client rating</span>
+              {realReviews && <span className="card !transform-none px-5 py-3 inline-flex items-center gap-2 font-bold"><Star size={18} className="text-sun" fill="currentColor" /> {reviews.rating.toFixed(1)} ★ client rating</span>}
               <span className="card !transform-none px-5 py-3 inline-flex items-center gap-2 font-bold"><Award size={18} className="text-brand" /> 50+ brands scaled</span>
             </div>
           </Reveal>
@@ -231,7 +233,7 @@ export default async function Home() {
       </section>
 
       {/* google reviews */}
-      <Reviews data={reviews} />
+      {realReviews && <Reviews data={reviews} />}
 
       {/* instagram live feed */}
       <InstagramFeed posts={igPosts} />
@@ -259,7 +261,7 @@ export default async function Home() {
           <Reveal>
             <span className="eyebrow">Free growth audit</span>
             <h2 className="font-display text-3xl md:text-5xl font-extrabold text-balance mt-5 leading-[1.02]">Find out exactly where you are losing customers.</h2>
-            <p className="text-muted mt-6 text-lg leading-relaxed">Within 48 hours you get a written audit of your website, SEO, social and ads, with a prioritised 90-day plan. Worth Rs 10,000. Free for Delhi NCR businesses this month.</p>
+            <p className="text-muted mt-6 text-lg leading-relaxed">Within 48 hours you get a written audit of your website, SEO, social and ads, with a prioritised 90-day plan. Worth Rs 10,000, free for businesses anywhere in India.</p>
             <ul className="mt-8 grid gap-3">
               {["Website conversion and speed review", "Keyword gaps vs your top 3 competitors", "Ad account waste analysis", "Social content scorecard"].map((x) => (
                 <li key={x} className="flex gap-3 items-center font-medium"><span className="w-7 h-7 rounded-full bg-[#0b0b14] text-white grid place-items-center text-sm font-black">✓</span>{x}</li>

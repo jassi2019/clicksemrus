@@ -35,6 +35,14 @@ export type Post = {
 };
 
 const INDEX = "posts:index"; // set of slugs
+
+/** Off-topic celebrity posts the keyword writer made in Nov 2026 (Bigg Boss, film cast). Kept in Redis
+ *  for the admin, but 404 on the site and left out of every list, sitemap and interlink. */
+const REMOVED_SLUGS = new Set([
+  "how-got-evicted-from-bigg-boss-tonight", "15-nov-bigg-boss-elimination", "is-manish-evicted-from-bigg-boss",
+  "cast-of-student-of-the-year-after-dark", "manish-goel-eliminated", "manish-goel-bigg-boss-eviction",
+  "is-manish-goel-eliminated", "is-manish-goel-evicted-from-bigg-boss", "is-manish-goel-evicted",
+]);
 const key = (slug: string) => `post:${slug}`;
 
 async function listDbPostsRaw(): Promise<Post[]> {
@@ -53,7 +61,7 @@ export async function getAllPosts(opts: { includeDrafts?: boolean } = {}): Promi
   try { dbPosts = await listDbPosts(); } catch (e) { console.error("posts: Redis read failed, serving seeds only:", (e as Error).message.slice(0, 200)); }
   const dbSlugs = new Set(dbPosts.map((p) => p.slug));
   const seeds = SEED_POSTS.filter((p) => !dbSlugs.has(p.slug));
-  const all = [...dbPosts, ...seeds].filter((p) => opts.includeDrafts || p.status === "published");
+  const all = [...dbPosts, ...seeds].filter((p) => opts.includeDrafts || (p.status === "published" && !REMOVED_SLUGS.has(p.slug)));
   return all.sort((a, b) => (a.publishedAt < b.publishedAt ? 1 : -1));
 }
 
@@ -79,7 +87,7 @@ export async function getPost(slug: string, includeDrafts = false): Promise<Post
   }
   const p = dbPost || seed;
   if (!p) return null;
-  if (!includeDrafts && p.status !== "published") return null;
+  if (!includeDrafts && (p.status !== "published" || REMOVED_SLUGS.has(p.slug))) return null;
   return p;
 }
 
